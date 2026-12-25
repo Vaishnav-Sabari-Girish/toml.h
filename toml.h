@@ -15,6 +15,8 @@
 #include <stddef.h>
 #include <stdbool.h>
 
+#define TOML_H_VERSION "0.2.0"
+
 #ifdef __cplusplus
 extern "C" {
 #endif
